@@ -1,3 +1,4 @@
+
 # 🧠 Re-Mind v2 — An Agentic AI Tutor That Learns When You'll Forget
 
 **Winter in Data Science (WiDS) 6.0 · Analytics Club, IIT Bombay**
@@ -70,3 +71,5 @@ Basic Python (variables, loops, functions, lists, dicts) · comfort with VS Code
 
 ## 📚 Further reading
 [FSRS / open-spaced-repetition](https://github.com/open-spaced-repetition) · Sutton & Barto, *Reinforcement Learning: An Introduction* (free online), ch. 2 & 6 · [Gemini API docs](https://ai.google.dev/gemini-api/docs) · [Streamlit chat tutorial](https://docs.streamlit.io/develop/tutorials/chat-and-llm-apps/build-conversational-apps)
+
+# REMIND--CHATBOT
