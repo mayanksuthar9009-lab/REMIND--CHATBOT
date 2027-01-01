@@ -1,3 +1,6 @@
+
+# REMIND
+MY GEMINI-POWERED CHATBOT PROJECT
 # Week 1 — Foundations *(self-paced)*
 
 Read **Handbook §1–3** first.
@@ -12,3 +15,4 @@ Read **Handbook §1–3** first.
 Write **your own** `app.py`: a chatbot that saves `{query, response, time}` to JSON and shows the last 10 saved queries in the sidebar.
 Bonus: a "Clear history" button; a counter of questions asked today.
 Submit: GitHub/Drive link + screenshot.
+
